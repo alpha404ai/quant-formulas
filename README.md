@@ -45,4 +45,4 @@ $ python formulas.py
 
 Or paste one function into Claude Code: *"Explain this formula like I'm 12. Then use it on my last 10 trades."*
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
